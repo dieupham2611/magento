@@ -1,0 +1,7 @@
+[2025-09-16T14:00:25.747242+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is run [] []
+[2025-09-16T14:00:38.131490+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is successfully finished. Statistics: {"sum":12.3847219944,"count":1,"realmem":25165824,"emalloc":27830464,"realmem_start":92274688,"emalloc_start":87810952} [] []
+[2025-09-16T14:00:38.166505+00:00] main.INFO: Cron Job indexer_update_all_views is run [] []
+[2025-09-16T14:00:42.381659+00:00] main.INFO: Cron Job indexer_update_all_views is successfully finished. Statistics: {"sum":4.2150859832764,"count":1,"realmem":2097152,"emalloc":1708272,"realmem_start":117440512,"emalloc_start":115644048} [] []
+[2025-09-16T14:00:42.424298+00:00] main.INFO: Cron Job indexer_clean_all_changelogs is run [] []
+[2025-09-16T14:00:42.473755+00:00] main.INFO: Cron Job indexer_clean_all_changelogs is successfully finished. Statistics: {"sum":0.049404144287109,"count":1,"realmem":0,"emalloc":1072,"realmem_start":119537664,"emalloc_start":117354440} [] []
+[2025-09-16T14:00:43.410520+00:00] main.INFO: Cron Job consumers_runner is run [] []
